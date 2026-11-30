@@ -1,791 +1,209 @@
-  Speaker 1 01:11
-Hey, hey, Rudy, Hi, how are you? Of course.
+  Speaker 1 00:26
+Hey! Hey, hey, Bond? Can you hear me? Okay, okay, good? Yeah, yeah, congrats on the cut over. If no feedback or anything right from. Many of the app teams. No, I mean, it was too good to be true. Yeah, I was expecting some. Some something made. Anyway, I was constantly checking emails.
 
-01:18
-How's it going? Yeah, good. Good. When will the break good for you? Yeah, it's good. Okay, did you go anywhere, or are you just, uh, down? Mostly town, but took a small trip to San Diego. Okay, so. Not. Yeah, just like a day, they strip so. It's about, like two, three hours from your place, or yeah, two, two hours.
+00:52
+Too good to be true, and my concern was, I was actually going on a three week trip.
 
-01:45
-If there is no traffic, so? Uh, okay, yeah. Um, all right, so? The ngdc migration is done, right? So, one thing power never. Stank the whole world in public.
+  Speaker 2 00:58
+Oh, is it okay, of course, I don't. I have other team members in the team. I'm not saying I do not, but we did a lot of last minute circles on the migration utilities. Yeah. Yep, absolutely. Yeah, I'm gonna reach out to that. No, no guy and. We will need that utility, right?
 
-02:05
-I saw that I noticed it. A joy said, why is this? And then I forwarded him the other email, which he had sent just to you, right, and me saying he thanked us. And I said, pradeep drove the whole thing. He basically came up with Solutions. He worked with the vander, and nothing would have happened.
+01:15
+I'm gonna use that to move all the queries and stuff. And then it'll also come in handy for them. Standard support panel, right? Yeah, to the result, the package?
 
-02:22
-Uh, I mean, when I have my next call with him, I'll just say I've aligned with you. Rajpanishadi was trying to ping you almost on a daily basis, right and, and Rajiv.
+  Speaker 1 01:28
+And also it will come in handy for check marks 1, also right, so you have that RFP thing with you, right? Crystal has been sending, uh, reminders and whatnot. But
 
-  Speaker 2 02:34
-Rajiv contacted me to get this right, so the whole thing about query ID changing and all, all the things we drove, yep, but, but for somehow a joy made a comment. Looks like they don't see the value, I said. That's that's not possible. And I, I defended that and.
+  Speaker 2 01:43
+When I, I know, I am an office. Yeah, I'm unofficially asking, please, you know, somehow. You, please get it done. That's, like, Amit.
 
-02:53
-But I am going to circle back. So the reason I am having this conversation? I already know the answers, but given Joy had brought it up. I want to take it back to him and say, this, is it. The other
+  Speaker 1 01:51
+So, the
 
-  Speaker 1 03:04
-Thing,
+  Speaker 2 01:52
+Background on that is Amit wants everybody's opinion to be heard, right? Yeah, so that's where you, Dale, and, uh, I think I know if it's went to place. Yeah, Mercy. Oh, is it okay, okay, yeah, I know. Yeah, okay, sorry. As soon as they can. Okay, we are also migrating all of artifactory, right?
 
-  Speaker 2 03:04
-He said, okay, if they are not, you know, maybe have a one-on-one with power and Raj? On a regular basis, so that is something I'm. Reach out to Pavan and Raj to see if you know
+02:14
+Okay. Yeah, and the in the note that you send right. Is there any reason why you did not include absec?
 
-  Speaker 1 03:20
-I need to see what makes sense. How? Who is more involved Raj or Pawan?
+  Speaker 1 02:25
+No, no, so you can see, come on, why would I do that? I, I sent a note out separately to you and Rudy as well. Yeah,
 
-  Speaker 2 03:27
-Yeah, Pawan is on a day-to-day basis. He leads a day, and you know, Psy, and all the engineers? But Raj is more on a, you know, I think
+  Speaker 2 02:32
+No, no, I sent out. I, I'm asking, I understand. It looks like I asked. Knew that?
 
-  Speaker 1 03:36
-Slightly higher. He does get involved every now and then, but it's mostly. These are the three people. Okay, and then calculate through Satish vanquet, right? Yeah, they have a different reporting structure, so they report into. Yeah, it's a it's not Krishna, it's some somebody else.
+  Speaker 1 02:44
+Usually, what happened was, I mean, when this happened? I so wish you were having this conversation on the phone, not on teams, but so great. I'll have it, right? So, Raj is very. It works slightly different here, right? I mean, I mean, look at this. This end-to-end DC management completely.
 
-04:05
-No, I think I think Sati venkates and krishna's team Kenisha. No, he's not so. Sati shrinkled, he reports into. I forget his name, uh, there's another guy a million and million. Yeah, a million reports into Michael Gillard, Gilead, and they have a different reporting structure to Bridget. They don't go, they're not part of cyber.
-
-04:29
-I see, I see. I see species often different. I think he's not CDX for them. Yeah, he's not here, but they they work very pretty closely. And sometimes they have their differences. But yeah. You know that shows up in the meetings and stuff, but they they work pretty closely?
-
-04:46
-I mean, I, I was disappointed, too, and I saw that email and. Can you reach out to Pawan directly? And I'm gonna yeah, I'm going to reach out to maybe reach out to Raj if you can. Yeah. Yeah, so Raj, I want to just say, hey, this came in, and as I noticed it, so I want to talk to him and talk to you about it.
-
-05:10
-And I'll just say maybe we have a one-on-one every you know?
-
-  Speaker 2 05:15
-And anything that's high on your plate. You can bring in power if you need. But I want to have that relationship, right? So, here I. Maybe they don't like the fact that they?
-
-  Speaker 1 05:28
-I mean, we came up with the solution. We directly talked to the vendor to wait it, right? So, yeah, maybe they were a little upset, but at the end of the day, you know, we wanted to get this done right, so? Yeah, exactly that. So how is the engine pack?
-
-05:43
-Are we seeing any any issues there or how's that going so far? None, and nobody has seemed to have complained. But I mean, only this week, people have come back, right? So you'll start to hear some complaints starting this week. Okay. But yeah, and then. Maybe first week of December.
-
-06:03
-After that, it'll lay off because there won't be any activity. Because there's a change freeze, right? People don't do any code deployments instead of unless it's emergency. Yeah, that is not true for any OSS remediation. So, if anything happens, they'll continue to do it. Yeah.
-
-  Speaker 2 06:18
-Or any vulnerability remediation or any kind of touches and all this.
-
-  Speaker 3 06:22
-Yeah, so, but it's just plant migration, so we have to get. I have updated a joy.
-
-  Speaker 2 06:29
-That we are going to do. We are going to do the engine backup grade. Okay, so let's make sure that Steve on track this week. Spend time on it and try to get that done, of course, right? December 11th is the target so? Yeah, there is a yeah. One minor thing that you did not anticipate is the engine, uh, the CX audit packaging.
-
-  Speaker 1 06:53
-Is a package tool right instead on our desktop, so the packaging process for the installed packages is a little. It's not straightforward. To put it together. So? We are trying to get that package somehow, but. Yeah, that is the only roadblock. I mean, we have some work around. Where we have the six already installed on a server, and we log in there and use it.
-
-07:16
-But uh, on the, we would want that packaged and deployed on the desktops for all. The for everybody, right? So, for the India team and everybody? Yeah, that's the only. You know? A minor. What? What
-
-  Speaker 2 07:30
-Is the holdup you had a check marks weekly today? Was it? Did it come up the engine pack upgrade and all of that. Yeah,
-
-  Speaker 1 07:36
-Yeah, we did. I mean, it was communicated to. I mean, vendor is okay, I mean, whenever I said, you directly go to nine eight. We cannot do that right now, so we're just doing the engine pack so they're they're okay with it.
-
-  Speaker 2 07:49
-So, the CX audit, what is the holdup? Is that a licensing is a technical thing? What it is, it's
-
-  Speaker 1 07:54
-The internal process. So, Wells Fargo, you know, you would have seen this company portal, right? The company portal is where all the? The packages are installed. Hello, I can.
-
-08:12
-Yeah, so. Are you shedding something? Oh yeah. Here. So, this is the the company portal, right? This is where you install the packages.
-
-  Speaker 2 08:26
-So, if you search for cxr, it will give you the current version of cxr.
-
-08:37
-Of course. It's not coming up right now. Yeah, it shows the current sets 974 version of CX for it, which which has to match the version of the check marks, which is installed and deployed, right. So, you see that here. So 9.4, so this is currently installed, but we need this upgraded to 977 one zero zero three.
-
-08:59
-So? This is basically the tool writing the query writing tool that is installed on our on our machines. So, this for this? Yeah, the packaging process is done internally, not. So, Wells Fargo has a packaging process where we have to tell them we have to upgrade the pro this product to a new version.
-
-09:16
-And, yeah, and it has to be tested and then packaged and certified. So, it's an internal. You know, process that that we have to follow to get this deployed. So it's already initiated, but this is the one which. Take, you know, this might? Yeah, the timeline is a little chart for this one.
-
-  Speaker 1 09:38
-Or it can happen right after correct? Yeah, it
-
-  Speaker 2 09:41
-Can happen. Also, yeah, it has to happen because we have to have this version matched to the one in production. So? So, yeah,
-
-  Speaker 1 09:52
-November 30th. You think this will be done in a week or so, or how do we escalate this to get this done. Yeah, if it comes to escalation, I'll I'll keep you involved, so we, we have to work with the product owner in TSC for cxr it.
-
-  Speaker 2 10:05
-Yeah, he's a person. It's a very old process, and uh, it's a very manual process and. But yeah, if it requires escalation, I'll you know, you will. We will let you know. They have been responsive. They know about the timeline and everything, because yes.
-
-  Speaker 1 10:27
-Yeah, because the our window is 11. If we miss it, it's going to be a big problem. Yeah, this one will come on a daily basis. Yeah, yeah,
-
-  Speaker 2 10:35
-This won't cause that to be delayed, and this might, uh, we have a backup of. We have a shared server right where cxr is installed, so we'll use that as a backup. For the for at least for the upgrade to go through, but we'll still have to package it.
-
-10:49
-Sooner or later, yeah, go ahead and package that. Um, and then.
-
-  Speaker 1 10:56
-Then we should do it. Okay, we have, because that is a basically after we got the confirmation from Rajiv. I let a joy know that this is happening, right? So, yep. That's basically what we're doing is nine seven four. 9.7, then there is another dot, right? One zero zero three,
-
-  Speaker 2 11:20
-Correct? Right now, we are on zero zero, seven nine seven, four one zero zero seven, two nine seven, seven one zero zero three. That one zero zero three is they are. They are minor patches to the to that portion. I see, I see. Okay.
-
-  Speaker 1 11:41
-All right. So, let's, uh, let's see, uh? Or that?
-
-11:52
-Uh, next week, we have the RFP, right? So, yes. We'll see if they push it again, but it is on 11, 14, sorry, 12, 14. So, December. So, a couple of weeks later, so two Mondays after this?
-
-  Speaker 2 12:10
-One days after this right, August 7th and 14th. What time is the meeting? Do you know? I have to open it up 14, you should have it. I mean, you are on the invite, so 11 A.M.
-
-12:26
-11am okay?
-
-  Speaker 3 12:33
-I have a dentist appointment will tell that day, but okay. I should be okay. I'll see what I can do. Yeah, I think they would want you there. Definitely! I'll be there. I'll be there, so we should be able to.
-
-  Speaker 1 12:53
-So we basically this and we, we give our scoring. And then they basically go around the table and. Ask what the scoring is or how does it happen? I've never. This is new to me, so I have never been in
-
-  Speaker 2 13:07
-Such these. I mean, they are trying to get consensus on. Uh, agreement, usually the. The team pursuing the ARP. They make the decision. And now they have made this a very broad agreement panel, which is weird. I've never seen this before, so this is like a. I don't know what Amit wants to get out of this.
-
-13:28
-Maybe he wants consensus around everybody? Uh. Okay, okay. Uh, all right.
-
-  Speaker 1 13:39
-Like you, you had your reasoning in all of them, right? So, I, I basically didn't add that. So, I adjusted the percentage, and it was optional anyway, right? So? So we can defend. Yeah, I also told them that the process is very, it's very cumbersome, the yeah.
-
-  Speaker 3 14:07
-I also open. There's something called the loudspeaker. Liquid.
-
-  Speaker 2 14:11
-But I'm guessing I. I put in a comment there stating. This RFP process. This is, I mean, nobody's gonna sit there and do the Excel sheet, right? I mean, there are like 3, 000 rows, and nobody's gonna go to each row, and it's it's, yeah, you should notice. Yeah.
-
-14:30
-This RF.
-
-15:00
-Fp, but I mentioned that there is a recent RFP that you know could resulted in a huge Excel sheet. It's very cumbersome to. Do this, this, and this so? I probably will go into the RFP guys, and it's not coming back to us because. Yeah, because I think John's questions, John has done a few.
-
-  Speaker 1 15:22
-Rfis, I believe, but his question list was less. And they didn't have enough people, so whoever wanted it. They kind of scored it. Okay, so somehow they worked it out with. So, we need to. I don't know why we should have just not allowed it to extend. But now everybody is filed on to that, right?
-
-15:46
-So yeah, next time if we, if we do this. Next time, we will be careful. But let's see, let's see what? So, what? That's going on there. Okay, so the RFP engine pack is the key thing. Talk to Pavan only, just say. Yeah, the whole world came to know, just just ping him and talk to him.
-
-16:07
-Like, saying, I know, you thanked, I know, I contributed, but it went to that email that Krishna sent and went to a joy and enjoy. Had to add us, right? If you see, Krishna did not have us. Yeah, and a joy added us, right? So, just say, that comment was made.
-
-16:22
-So, how can we improve it and all, so you can you? Just have? Um, and you and I can have. Have a you know thing with the power, and then I'll try to get? And get a one-on-one with Raj on that. Okay, so see what happens, but I do want to mention and you mentioned it to the power I mentioned.
-
-16:40
-Let's, let's tag team. Yeah, you mentioned
-
-  Speaker 2 16:42
-It
-
-  Speaker 1 16:43
-To power and I'll mention it to Raj, saying, okay, this is what it is. Yeah, and Pavan was like continuously chatting with me during the night of deployment and.
-
-  Speaker 2 16:52
-Do we need to talk to the vendor to make sure Psy is doing everything right and Psy was calling me every every night he would call me and he would ask? You know? Yeah, I mean.
-
-  Speaker 1 17:03
-Doesn't see it that way. I mean, he thinks that, uh. I mean, I'm surprised to you saying that. Yeah, sorry! Hello, yeah, I'm saying, can you hear me? Yeah, I can handle. Yeah,
-
-  Speaker 2 17:27
-Yeah, I'm surprised that Joy is saying that, you know, they don't value our contribution. Yeah, maybe he's right, I don't know he was trying to take a dig at me or not. I don't, I don't know. I basically.
-
-  Speaker 1 17:38
-He can come. I can't hear you. Can you have enough?
-
-  Speaker 2 17:47
-Yeah, now again when you say that, but it's like, uh, breaking on and off. Yeah, I think what is happening is when I move here. You cannot hear in here. Okay, yeah.
-
-  Speaker 1 17:58
-But my hand comes in front of the microphone right here, right? And then it, then then you cannot hear. So I have to be careful with my hat, okay? Because I have seen, I've seen that with other other calls that I have. Uh, okay. Here, we'll see. You talked to power.
-
-18:17
-I'll talk to Raj and come up with that. Yep. Then there is the next thing I want to talk you about. So John Hague is pretty good, right? He's actually, yeah. He
-
-  Speaker 2 18:28
-Was pretty good, and he's been at the other company for many years. I think, since his he probably did for, like, many years he's been with, I forget the other company.
-
-  Speaker 1 18:41
-Okay, forget the name. But yeah, if I can bring, but he's been with them for yeah. It's in New York City, Thompson Reuters.
-
-  Speaker 2 18:49
-Right?
-
-  Speaker 1 18:49
+  Speaker 2 03:05
 Yes,
 
-  Speaker 2 18:50
-See, he's been with them for quite some time. Like, more than 10 years, 10 plus years. And, uh, he's, you know, he's just casually looking. And, uh, he is, like, local, to Minneapolis, so? And, uh, he's like, carefully looking to see, and he, he is pretty solid. So, if he can get him and he'll be sort of.
+  Speaker 1 03:06
+One drives Krishna Munich. The whole thing goes above and upward, not too different from you. David, yeah. So, when I'm writing to Krishna, there is a lot of filtering that goes on on any health.
 
-19:11
-Hard to somehow. Pull him to Wells Fargo, but if he can, you know, if the recruiter can do, her magic can convince him to jump over. That will be great. Oh no, he he accepted it. So we just pay him enough.
+  Speaker 2 03:18
+Okay, right, specifically wanted a certain content a certain way. Some people advertise the certain way. Oh, is it okay? Other than
 
-  Speaker 1 19:25
-We should get them. Yeah, say that again one more time. I mean, he, he interviewed, and he accepted the round two, so round two is tomorrow, okay? And Dante, don't decline. That is to view, so I'm going to be I'm interviewing 13 about. Okay for the contractor role, right?
+  Speaker 1 03:29
+That, I had no intent of excluding you. There's nothing I would gain by excluding you, right. I mean, if I was,
 
-19:53
-Put him as round two. I want J to meet him instead of having a. This is a contractor thing, and I'll get to it in a second.
+  Speaker 2 03:34
+I yeah, I
 
-  Speaker 2 20:02
-The contractor, saying, I have four vaccines, one for Sr, one for Sammy area, one for LXC, and one for Miraji, right? So those, I don't know what's going on there. Okay, one of those back cells for LXC. I want to keep Dante if he's available. Uh, but I don't need that immediately.
+  Speaker 1 03:35
+Was telling one of my peers or something. I would gain something out of it. Yeah, looks
 
-20:22
-If you lose Dante, we lose Dante, we'll get somebody else. While there are two? There are two renewals that are happening. One is Ramesh. Which is 12, 31, and the other one is 12, 31. Okay, okay, so what, and I, I need you to align with me on this for the 1231 keystick extension.
+  Speaker 2 03:39
+Like ajoy asked as to why you did you, as in, you did not include absec. What are they? Are we not contributing because we did contribute right to the entire?
 
-20:44
-I will extend it, but I'll ask for a replacement because I don't think she I even an OSS. She's not adding much value. He's doing the so what happened in with her. Is he started in July? Okay. And she was the ngdc migration. And because you, and again, there are pretty strong.
+  Speaker 3 03:51
+No, I mean.
 
-21:07
-Is reduced to a note taker if the GDC migration, right? She was basically maintaining a spreadsheet. That she did not. And. Infinite Oasis. It's the siege. So, so what I'm thinking is given? I am short-handed on OSS. I'll bring in somebody who can, you know? Uh, who can replace her?
+  Speaker 1 03:57
+I would not have asked you, but looks like Ajo, I asked. Absolutely and and I, I didn't. I send a note to you and Rudy, yeah,
 
-21:35
-Uh, and contribute more on the OSS side.
+  Speaker 2 04:07
+Yeah, you did. Yeah, thank you. Thanks for that. Yeah, I
 
-  Speaker 3 21:39
-You tell me, will that work for you?
+  Speaker 1 04:09
+Mean,
 
-  Speaker 2 21:44
-Yeah, but we wouldn't.
+  Speaker 2 04:09
+He on that specific. Note if you see, that's not even my language. Yeah, the email is not even my language. Okay.
 
-21:49
-It would work for me. In the sense, I mean, ngdc migration is done.
+  Speaker 1 04:18
+There are several things behind the scenes.
 
-  Speaker 1 21:52
-So, there was this conversation this morning between omkar and the emphasis person. I forget his name, power, and something. So, they're basically saying, now that ngdt is, is done, almost done. We can re-switch here. We got to do check marks one work if anything comes up. So, that's, that's how they are positioning her so.
-
-  Speaker 2 22:14
-No, I'll talk to. Who is it? Uh, the power code? He's the person in charge for emphasis people. Maybe he reports to him or the other way around. But yeah, one of those people. But yeah, he, he basically said, we will. There is the.
-
-  Speaker 1 22:40
-In the sow. I think check marks 1 is also in there, but there are no resources aligned to check marks one from emphasis. Right. So he, he was he. He was pretty much saying. Do any check marks? One work that comes out. You know, after this,
-
-  Speaker 2 22:59
-Do you think she'll it'll be a learning cup because she had zero experience in check? Markers correct. Yeah, but she was one working pretty. I mean, you can talk to. She was primarily working with kalpana. And Tracy. So you I, I can try to get feedback from them as well.
-
-23:15
-But uh, if you want just, you know, send them a note. They'll let you know how she's been working. I mean, from my perspective, she's been religion. I mean, if you assign a task? Try to get it done, and she she does. She's not like. You don't have to go and follow back with her.
-
-23:32
-That's been my impression. But yeah, I yeah, I cannot count. But let's just be my question.
-
-  Speaker 1 23:46
-Yeah, that is. That is why I'm not getting the right people focuses. My issue is, I'm not getting the right people for us, right? So?
-
-  Speaker 2 23:58
-But OSS, you, are you looking for? I
-
-  Speaker 1 24:00
-Mean, think about it this way. Think about it. This way, she's a person with 10 years of experience, right?
-
-  Speaker 2 24:05
-Yeah,
-
-  Speaker 1 24:05
-She, she's.
-
-24:17
-Again, breaking. Okay, hold on, hold on.
-
-  Speaker 4 24:32
-A spreadsheet.
-
-  Speaker 2 25:02
-Okay, got it. Yeah, that makes sense. Yep. So, have you?
-
-  Speaker 1 25:06
-If you want, you can just given this topic came up. I'm not going to act on it right now, but given this topic came up. Can you get some feedback from Tracy and kalpana, like unbiased feedback? Yeah. You didn't bring her through some, you know, some referral or anything right?
-
-25:25
-No, no, nothing. Nothing really. I was a completely unbiased assessment right from your side. Yeah, I don't stand to gain from many of this.
-
-  Speaker 2 25:34
-No, no, I'm just, I'm just saying it, but I, I'm pretty sure I know of the answer, but I'm just asking right, because I.
-
-  Speaker 1 25:44
-That is what I'm struggling with. Okay, cx1, December. It may happen January and all we will get miraji's replacement at that time. Okay. Hopefully. Or if if not, we may get some other resources. But.
-
-26:01
-That is what I mean, I'll have to clear with a joy coach. And those guys read that the two guys, there's nitin nitin and joy, Nathan, you know, yeah, anything has spoken to a couple of. I don't know what this role is, but this guy also is emphasis. That is for sure.
-
-  Speaker 2 26:20
-Oven. God is not emphasis. The one God is works for. Give me one second, okay?
-
-  Speaker 1 26:38
-Information security engineer 4, he is the contingent, then I do Nathan.
-
-  Speaker 3 26:50
-Yeah, they're all under Michael Burkett. I mean, I don't know what he he's been pretty much doing this work, right? So, he's been.
-
-  Speaker 1 26:59
-Is an analyst. Nathan is an analyst working, according to Tom Stanley bhavan. God reports to Michael Burkett, who reports to.
-
-  Speaker 3 27:09
-Mike spandy.
-
-  Speaker 2 27:11
-Yeah, but I, I don't think they don't, they're not getting paid like a contractor where only you know they are overseeing the emphasis people they don't. I don't see them doing any actual engineer work. They are just randomly given titles. Okay, yeah, they don't. They don't do the actual work or anything like that, so I have not seen.
-
-27:31
-Him or Nathan do work. I mean.
-
-27:37
-Is another guy.
-
-  Speaker 1 27:41
-But he reports from Tom Stanley, a joy is there, Nithym. Is there? Unless or MLS 4 mm power 1, is there? So, Pawan is reporting to Michael Burkett, Nifty Mana Joy, right? So?
-
-27:59
-So, I need to talk to omkar also right to get this make this happen, right?
-
-28:07
-Okay, okay.
-
-28:12
-All right, I will. So that is what I ask for feedback from Tracy and Kalpara, meanwhile. And get get? You know the task for what have you given tasks? Can you explain me what kind of task because I have like a rotational candidate there? I'm asking him to take the notes.
-
-28:34
-And he, so I don't see a level 4 engineer there. You follow what I'm saying.
-
-28:47
-That is what I'm I'm thinking. I don't want to let go of resource if I don't find a replacement. That's the problem. I
-
-  Speaker 3 28:54
-Wanted to say that is now that miraji is no longer there that the contract and the dollars, the monies they get absorbed, and that record disappear. So, that's something,
-
-  Speaker 1 29:05
-No correct. I, I have. I have bachels for four of them, so I don't know what to do with it. Samir expired, LXC left Miraji. We had to let go right,
-
-  Speaker 2 29:15
-Samir experience, and he passed away.
-
-  Speaker 1 29:24
-At least contract expired. Okay, we had to let go LXC left and then, who else is we hired him, right? So, there's nothing which we have done so.
-
-29:41
-So, can you get the quick feedback so that I can align with omkar to see? I'm exploring this right? Yep, I let Catherine know. I let Catherine know that. I might want to replace. And I can have omkar aligned with all these guys right within Pawan. Yeah. So,
-
-  Speaker 3 29:59
-Let
-
-  Speaker 1 30:00
-Me let me talk to omkar to see. No, no, I, I have somebody. Now, the question is? Uh, that person is going to be like, let me forward, you say. Let me send you a couple of resumes, okay? So they are not check marks, but they are coming blind, but Asan can vouch for them in the sense.
-
-30:23
-What he says is for the work that we need for OSS. Um, they will be able to do it. Let me see the downloads.
-
-30:37
-Because he's. Let me send you this.
-
-30:44
-But it will be. It will be in in an sow, which would be.
-
-30:51
-Hey, can, you. Can you hear me? Yes, hello. Yep.
-
-  Speaker 3 31:08
-Okay, can you hear me now? Yes!
-
-  Speaker 1 31:14
-Yeah, so this guy, so the work that we need for OSS? Uh, Efan was saying, get this guy because he has worked in different places. He's quick to learn. And SN can actually assign him the work. The other pieces, you know, this is the contractors. You following me. Yeah, yeah.
-
-31:36
-Sometimes. What's happening is, it's at the end of the day, maybe later in the evening. We have work, right? So? Uh, I mean, this guy is ready to do that. And save is also ready to do that. Yes, yeah, one thing Saeed reached out to me, he said. He wants to.
-
-31:55
-He's saying, is there any opening in in the SAS team to do work? Is saying that SAS team is very cool, and there is a lot of pressure, and I'm pretty sure that's what's happening, so I don't want her to pollute the environment where she is sleeping for a level four.
-
-32:18
-So? You have to think as a lead, right? If you're getting paid at a level four, I expect you to operate at a level correct, right? Yeah, so.
-
-  Speaker 2 32:32
-He was reaching out if there is any ft roles that he can apply for. I said, we know, as I've talked. They said, you know, if there is anything, just, you know, talk to Rody about it, don't, you know, don't don't come to me, is what I told him so?
-
-32:50
-When did he? When did he say this was like couple of weeks ago? Okay.
-
-  Speaker 1 32:59
-Now, this this guy is another.
-
-  Speaker 3 33:04
-And let me show you. This is another.
-
-  Speaker 1 33:08
-And this is the meeting chat. I am putting it in the right. No, no, no, no, no? What is this one? Yeah, okay. So he gave me two two guys. Okay, one one either. One can come in as a contractor, but problem that I have is my contract. Positions are all on.
-
-33:29
-On hold right now, so I'm trying to find somebody who can be who can quickly hit. Road, running on Oasis, right? And I'm not seeing that output from Keystone, I mean, yeah, yeah, she. She
-
-  Speaker 3 33:41
-Might
-
-  Speaker 1 33:42
-Be good in what she was doing with trash Tracy and kalpana, which is very laid back work once a week. You have some documents. Uh to update and stuff like that, but Oasis needs like daily on your toes, right? Because we
-
-  Speaker 3 33:58
-Get
-
-  Speaker 1 33:58
-A signed action items, like all the time, you know?
-
-34:05
-This one looks better than the other one, so.
-
-  Speaker 3 34:18
-So, between
-
-  Speaker 1 34:18
-The two, the other risk I have
-
-  Speaker 2 34:21
-Is, you know, if dcms is time bound, right? If they join, and then, let's say, we have extension till Factory. And then after that. What happens? They
-
-  Speaker 1 34:32
-Will extend it till the end of the year or not while they work for another extension. So those things are there. If you come in as a separate contract like an independent contractor, then you have, like, two years, right? Yeah, so I need somebody who's flexible, meaning they can come in as
-
-  Speaker 2 34:51
-Have emphasis, and then they can switch to another. I think you can? If you want, you can ask emphasis
-
-  Speaker 1 34:57
-To, you know, make them a contractor or whatever, right? I don't think emphasis would be. Hesitant to, you know, hand them over to Wells Fargo. That's something you can work out with the vendor. Yeah, with emphasis, they should be okay,
-
-  Speaker 2 35:12
-So emphasis can give sow. Emphasis can give regular contract also, right?
-
-  Speaker 1 35:17
-Yeah, whoever is coming through emphasis. You can ask them to switch to a direct contractor with Wells Fargo, that should not. I mean,
-
-  Speaker 3 35:24
-That's something I think you can work on with the emphasis I've seen that happen in other places.
-
-  Speaker 1 35:30
-They should be okay with it as long as I mean. At the end of the day, they want the solubly money, right? So, I don't think they care.
-
-35:39
-I see, I see, I see. Okay, so let's do this because I'm trying to figure out I I need.
-
-  Speaker 3 35:47
-Efficient people, right? I need efficient people because we are not getting head count, and every time I ask my head count, somebody pushes me down.
-
-  Speaker 2 35:55
-You know. So whoever I have, like niraji, was basically a deadweight. He was doing nothing right. A couple of hours of work a day. He figures, probably three, four three hours a day or something because she's attending a couple of meetings, making some notes, but she doesn't have.
-
-36:14
-And a full 8 hours of workload. Okay, correct? So?
-
-  Speaker 3 36:19
-So, that is why I'm thinking, if I can get somebody other than her, even though she comes under that person comes under the same sow.
-
-  Speaker 1 36:28
-Um, the first guy or the second guy one of these guys, right? Whoever is willing?
-
-  Speaker 2 36:34
-Then, you can still use that person for some of the CX one work. Or, you can use mirage's replacement. Yeah, sure, even though they can, they can have a story saying. And, you know, helping out with cx1, but? Uh, but they contribute to OSS, so that's what. That's what my idea was to keep it separate, but I'm not getting I'm not getting those wrecks filled.
-
-36:58
-Yeah. So, if you prefer the second person as? The guy who can, you know, who can come in and? Uh, help with cx1. Then, I can think about it, but I found was thinking if we need immediately with big workload. If you want to have somebody work till you know late in the evening.
-
-37:20
-Things like that without complaining. The first guy is the right person because we have that workload. Even then, how can we have? Is not up to the mark. Science is doing, but it's not enough. Okay, I, I need another person like Syed so? Got it.
-
-  Speaker 3 37:43
-I'm hearing a lot of echo ellip from your side. Or no, I don't have anything here. I mean, I don't hear any Echo. Yeah, okay, so I don't know you hear your own voice back. Yeah, I'm getting my own voice back. Let me see. Let me turn it on and try to change my.
-
-38:20
-Yeah, it's.
-
-  Speaker 1 38:23
-I think Echo is gone. I think I switched. Switched audio between the two. That's why the echo is gone. Okay? Yeah, so. Give me feedback from those guys.
-
-  Speaker 3 38:38
-But it is still doable, right? It won't cause you too much of an issue if I get somebody from OSS. That's fine, because I'm not. I, I need help there. And just.
-
-38:51
-And when? When was this dcms meeting who all were there in the meeting today? Uh, me, it was set up by some lady named Anne.
-
-  Speaker 1 39:01
-But she, she got laid off. I think she's no longer with the company now, so it was me omkar and. The other person Pawan power.
-
-  Speaker 3 39:16
-Okay. And it was just. It was discussed that we could use our for ex1, right? Yeah, at least in the internet. For now! Or not, but we could get.
-
-39:33
-No, I didn't say anything. So, what I'm seeing is my plan would still work, right? I just have the line with it should work. Yep. Okay.
-
-  Speaker 1 39:49
-All right. Let me see if I can get the feedback. I'm going to talk to omkar Pawan.
-
-  Speaker 2 39:55
-And I want to between these two guys. I sent you whoever is willing to come join emphasis. I want them to to get ready. Okay, our entitlements stuff like that that we can all work out, right? Yeah, yeah, I would. So, my request really is, let's not. Uh, off board her before the end of the year, because let's let this upgrade and everything happen.
-
-40:22
-Okay. So, another two, three weeks, at least, so that you know there is?
-
-40:32
-Okay.
-
-  Speaker 3 40:32
-But again, if if it is, then we have to extend with somebody else starting January 1st, correct.
-
-40:47
-All right. Give me the feedback and we'll see because we still have to, even if you're going through emphasis. We still have to do the interviews and everything, so.
-
-  Speaker 1 40:58
-Yeah, we
-
-  Speaker 3 40:58
-Will interview this candidate and then should be it right? Yeah, whoever emphasis is bringing in as a replacement, we still have to interview the candidate. Yeah, so, but my thing is I, I'll tell them to get this candidate and be linked to view them, right? Okay.
-
-  Speaker 1 41:19
-I spoke to Catherine and I said we have a candidate for Network who would be a good fit, a better fit for that role.
-
-  Speaker 2 41:26
-And she was okay, she said. Yeah, sure, if you just just work it out with emphasis, okay?
-
-41:35
-So? But, but what is it that she's going to do these three weeks? What? What is it that you need her for?
-
-41:45
-So the the packaging?
-
-  Speaker 1 41:48
-The yeah, there are some paperwork and stuff that she's currently doing as part of the upgrade itself. And the communication and all that is a lot of. Stuff that has to happen, right. All the people already know that, so she, she's handling it. Are you pushing out enough so that she's delivering on time for that or yes?
-
-  Speaker 2 42:09
-I think that's why she's talking to Saeve because she gets a task, and it takes three days to her to do it, and she's totally happy with that. And that's why she's trying to get saying. Fast team, as it's a very cool job. I think that's what's happening there.
-
-42:24
-No, no. And really, no, I don't okay. He
-
-  Speaker 1 42:33
-Has. When did he contact him? Oh God. I don't hold that against me, uh, Brody. No, no,
-
-  Speaker 3 42:41
-I won't hold you. You need to tell me because you are one of my trusted guys, right? So I, I should be able to talk freely with you, correct?
-
-42:55
-November 18th. Okay, it's been a couple of weeks, actually. Okay, maybe maybe they, they were in the office, one of those days. No, he basically heard from. From Oasis standard that miraji has left, and that's how it started. You know, if there is an open wreck?
-
-  Speaker 1 43:19
-And uh, he wants to know whether if there is any open, full-time wreck or anything, any contract, and that is a citizen. He doesn't need any. Paperwork or anything like that? And he, he basically is talking about all the work that we are doing in terms of, you know, he was initially part of that gt50, right?
-
-43:39
-So?
-
-  Speaker 3 43:45
-And he's trying to. Yeah, he's trying to praise me. Yeah, it's kind of weird. He's trying to praise you in a sense. He's saying the work that we are doing is very interesting. You know, if there is anything I'm interested, so it's yeah, I don't know.
-
-  Speaker 1 44:02
-Yeah, sure. Sure, I mean. We have put a lot of pressure on him because OSS is a very high pressure job. Okay, okay here, I mean.
-
-  Speaker 2 44:13
-It is probably one of the most stressful it is the most stressful one. Okay? Uh, yeah, but that's why probably. Paint that, and he says there is a. Dallas office gym. So, if he's a full-time employee, he can use the office gym.
-
-  Speaker 1 44:32
-And again that body will stop. Yeah, okay, yeah, yeah, that's. Get the feedback. Let me see what I can do. I, you still want it till the end of the year. Yeah, if. If it's possible?
-
-  Speaker 2 44:53
-And typically do they take two two weeks of contractals, because at the end of the year or no, they don't. I mean, if they don't get paid. I mean, if they don't work, they don't get paid, right? Yeah, that's how it is. Yeah, are you taking time off because I am taking time off and after summer, like 21st till 31st?
-
-  Speaker 1 45:12
-Oh, is it okay? I, I have to take, like at least my daughter again. She has a winter break. Pretty first.
-
-  Speaker 3 45:20
-19th. I mean that Saturday, so I'll fit in a couple of days. I don't. Do you anticipate anything?
-
-  Speaker 1 45:28
-Anything major I, I would. I'll still be in town though so. Yeah, so I, I have a couple of weeks. I'm going to put you as my backup for fast.
-
-  Speaker 2 45:39
-Between U and again there and then. Yeah,
-
-  Speaker 1 45:42
-Yeah, either. We usually don't try to take time off on the same day, so if I'm there, he'll he'll be there or it's vice versa, so we have that always figured out.
-
-  Speaker 2 45:51
-Yeah, he he has time of plant. So, yeah, work it out with him. Yes, he has, so we have a in the team. We have the team calendar.
-
-  Speaker 3 46:02
-For the F6 scanning, so everybody puts their time off. I tell them if you are planning to take time off, just do it in advance so that, you know, and there is a backup identified, so they all do. Okay, okay. All right, all right, okay? You know anything else from your site, we went over what it was.
-
-46:22
-Yeah, yeah. Uh, yeah, we talked about upgrade engine pack the migration. I'll talk to Pavan over it and. Okay, the VM access stuff. I am still I put in a. There are two things one is an ionth request that I put in request that you approved last week that Albert declined.
-
-46:41
-And again, you put today. Is declined. He wants business justification. I put in all the distribution that I can think of. He, he's like. A he has a boilerplant answer, which says. He wants business justification, so I, I don't understand what he is trying to get at.
-
-47:00
-Is it? Is it coming by? Is it coming through? It's going through aims. This is this boilerplate dancer. Clear business specification or purpose. Let's basically explain why you need the entire command for your role. Yeah, give it saying, I'm trying to get a VM so that we can have.
-
-  Speaker 1 47:21
-Access to frontier models for gt50.
-
-  Speaker 3 47:23
-Yeah, I. I did put all that, I, well, yeah, so just say for the gt50 enhancements. That we are planning.
-
-  Speaker 1 47:33
-Uh, for example, this we need access to Frontier models, and through a VM, we we should be. Otherwise, we won't be able to proceed with gt50 announcements, right? Okay. To support that saying, we have planned gt50 enhancements. Or which would require access to Frontier models. And for this, so we are not following the app ID.
-
-47:57
-We are not following anything, right? We're just trying to get access to Frontier model correct. We are. We have a new VM provision. The
-
-  Speaker 3 48:06
-Washing machine, which is provisioned, and this would enable my ID to log in to that virtual machine. So,
-
-  Speaker 1 48:14
-Yeah, you need access to a virtual machine to run gt50, so use these kind of words for gt50 execution with access to additional Frontier models, I need to log into a VM. I won't be able to run at local. Right, yeah. So, this is what these are the jira IDs.
-
-48:34
-These are the jira IDs, which which are required. These are the stories which are planned and I need access for this. So then you can say, you know? So, so make it more descriptive. See, this is the detailed use co-pilot. Put some fluff there, saying gt50 is the app I'm running it locally.
-
-48:53
-Now, I won't get access to the frontier models I need access to the frontier models based off. A VM login, you know, things like that? Yeah, I will. I, I never, I mean, this is.
-
-49:10
-Yeah. Try, try giving that full detailed make it like a half a page saying, this is what it is. And see what he says. Yep, and then I can ask. Alpert. I'll give him a heads up, saying, can he please access? Yeah, but once you operate, it directly goes to him so.
-
-49:34
-Yeah, it goes to him, and he's he's keeping on declining. So, let's give some more additional access.
-
-  Speaker 3 49:39
-Yeah, I'll do that right after this,
-
-  Speaker 1 49:42
-Maybe he's checking with a joy and a joy is keeping on declining, and I enjoy. Usually, he doesn't. He immediately approves. He doesn't even look at any of these. Set him as the alternate.
-
-  Speaker 3 49:54
-And because he doesn't want to, you know, why? Would he want to go to aims and approve stuff so?
-
-50:05
+  Speaker 2 04:21
 Okay,
 
-  Speaker 1 50:05
-Yeah, yeah, okay,
+  Speaker 1 04:23
+I had to do certain things a certain way.
 
-  Speaker 3 50:06
-So the the gt50 there is a new model adjudication that's still in progress. So that was, I added you to that email and the email from Mike. So that is still ongoing. So as of this morning, so the the new model, the new setup is good. But the?
+  Speaker 2 04:25
+Okay, now, like, I mean, nothing. Okay, something going on with you, nap second. Previous performance previous year performance?
 
-50:26
-They are. They have made changes to some deduplication logic. So right now, they have two models which actually have, which have been used as a single scanner, right? So they have the. Gpt56, and also they have Mythos 51 as the scanners. And both these channels identify similar findings. Okay, so they have added additional deduplication logic.
+  Speaker 1 04:41
+Is in all these expectations, and all viewers on the radar for a couple of things. Oh, is
 
-50:52
-At the front end so that? You know, the duplicates don't get reported twice, so those enhancements were paid. So, in effect? That should not affect the metrics around g50, but it will affect B and duplication percentage. So, now, the variation that has to be done is to ensure that.
+  Speaker 2 04:45
+It okay, okay, okay,
 
-51:08
-Water duplication logic we are put in. It's not into this generating the model quality. But at the same time, it's lowering the duplicate percentage.
+  Speaker 1 04:45
+So I had to specifically write a note a certain way. I mean, you saw that note is singing a lot of Praise on Psy, I mean, yeah. Not a lot of mention on remaining people. Got it. Yep. It was very, very targeted. Yeah.
 
-51:19
-There will be another run for that gt50. And so Mike was just bringing this morning, so it'll be some time today or tomorrow.
+  Speaker 2 05:02
+And since Milan and Raj had some sort of a handshake or whatever in the previous implementation, so I had to highlight.
 
-51:30
-I see. So, what are the new models they have myself with us to 5.2? Nomitos 5, 5, 1, and. The GT sol56. It is still the old model, but they have made some changes in the. At 5, 2, right. 5, 2 is the latest. Is it five, one five, two?
+  Speaker 1 05:10
+The names were given format was given. It was proofread multiple times before I could hit the send button. Was it? Oh my God, okay, I'm not as powerful as you think I am. Okay, nobody asked. Okay, oh man, this is.
 
-51:52
-Uh, I can get the version numbers. I think it's like five six is the.
+  Speaker 2 05:28
+Yeah, I. I didn't expect this to backfire, but no, no, I, I thought many. Yeah, and it looks like this is getting. Right? So he's, like, uh, why was an abstract part on the? That's the joyous question. Right. I and I have no idea. And again, like, I have nothing against a joy.
 
-  Speaker 1 51:57
-I thought it was five two. Yeah,
+  Speaker 1 05:50
+At all, and I'm not even in the same organic. Rudy is not a competitor for me. You are not a company. There's nothing right. Why would I explain one word to the other? In fact, you'll never see me send out those types of emails or anything because I am usually and back to sending the same weekend.
 
-  Speaker 3 52:01
-With us is five two, but they are. They're only using five one yet, so five two. That's the next next item, so. In about couple of weeks, the five two methods version is ready to be, you know, they're trying to figure out how they can use that to certify.
+06:07
+I want to monitor it for a week or two before I even call it a census, right? Yeah, you're not exactly. You and I did not work on other products or other platform upgrade so far.
 
-52:16
-You know, put it on a BAV scanner, so? Ryan linstein is the one who is doing all these. Yeah, and they are. They are the people in charge of.
+  Speaker 2 06:16
+Great for my artifactories,
 
-  Speaker 2 52:26
-But this is the bolt scanner or the BAU scanner. Ba scanner is the pipeline scanner, right? Correct, yeah. So are you? Are you evaluating lushman's team are evaluating? This is the.
+  Speaker 1 06:18
+And for all the control areas and all I usually don't send. Uh, oh yeah, we're all done. Good email. I don't do that. I'm very afraid of zinc implementation. Okay, okay. Got it. Staged. Email that had to go out okay, all right. Yeah, I, I don't know these Executives.
 
-  Speaker 3 52:41
-This is Ryan Ryan's, uh, you know, they are the ones who are doing all the changes and evaluations, but the people who are implementing it and running it for BAU are. Uh, is. The other team.
+06:38
+Yeah, some tassel going on so? Okay, I'm I'm in the crossfire. So okay. I mean, at some point, this will all be yours. Oh wait, wait in terms of check marks one. Once Up. Salt fiber that's managing that it will be Rudy and yours. No, no, I mean, we will need.
 
-  Speaker 1 53:01
-But this is, we are basically doing the lakshman's teams evaluation correct.
+07:08
+Yeah, we will still need you, right? We cannot. What will we do with the tool without the pipeline or?
 
-  Speaker 3 53:07
-Correct, but the these guys are the ones making
+  Speaker 2 07:16
+Functionality coding
 
-  Speaker 1 53:09
-Changes to the harness and stuff. Ctm cyber threat management? So, I see the other other people don't. So, the benchmarking and all that stuff is done completely by ctm.
+  Speaker 1 07:17
+Into pipeline different story. I'm not saying just that, but there are conversations that at some point Korean's platform people will fix this up, and it will no longer be all of.
 
-  Speaker 3 53:24
-Actually, the other other people are the ones who are in charge of.
+  Speaker 2 07:27
+Out. Now, a lot of people, folks, and all of that. I'm not sure if that would happen ever. I, this is
 
-  Speaker 1 53:30
-I see, I see, okay.
+  Speaker 1 07:32
+My opinion. I don't know my. It doesn't value, but those guys are not after I've worked with them here and there. They are not yet. They're not there yet. Absolutely not, not to the level of what kalpana has,
 
-53:35
-Okay, let me go back. We talked about the RFP and the India team feedback, right? So quotation some some minor. Stuff that's going on because they're trying to pin the the check marks migration problem. So, one of the reasons I told you, right? So? To one of the resource in India, saying he made the change in production.
+  Speaker 2 07:43
+Not even a support model. Yeah, yeah, they're not. They don't even know what what's going on, so it's pretty bad. And this is a two, two, and a half year old conversation every time during end of the year. This comes up, and then I know people do something or the other to retain one side versus the other exactly.
 
-54:00
-So they're trying to.
+  Speaker 1 07:59
+Please ask Dale. I think he has probably filled it, but you know, I, yeah, and Tracy, or absolutely, absolutely. I will. Absolutely. I will.
 
-  Speaker 3 54:05
-You know, giving bad feedback because he's he was the one inch out of the production change that caused the outage. Uh, yeah, so?
+  Speaker 2 08:09
+And leave me. I will, I'll have to find time. I'll definitely make time to do that. Okay, perfect.
 
-  Speaker 1 54:20
-Oh, where did that work? Nothing has happened. So, any kodesh ask me feedback for? All the people. The entire India team, so I'm just taking. Nodes from their?
+  Speaker 1 08:15
+And one other thing is the we are doing that engine pack thing, right? I know, Tracy said. There is no scan team involvement, but I mean there has to be at least some sort of a regression, sort of a test, to make sure nothing is broken. Yeah, I think that's the only one?
 
-  Speaker 3 54:34
-From jeera, right. What they've worked done and stuff, so you said you wanted to review that I'll send it over to you. And, you know, take a look at it.
+08:30
+Yeah, we will have our standard performance Suite that we can run as well. If you do a hot fix, perman will have to have, like, into integration of all the components like service now and all the stuff. So, engine back is just limited to the rules. And we are not even adding new.
 
-  Speaker 1 54:44
-Oh yeah, yeah, give me give me the.
+08:52
+There are a lot of new queries introduced as part of the engine pack 977. So, we are not doing any of that
 
-54:50
-Uh, yeah, you can send that to me, and I'll take a look at it. Okay.
+  Speaker 2 08:57
+Between now and December 14th. December 11 is the plan. So, next Friday, okay, next Monday. Uh,
 
-55:13
-I think that's all I have right now. So I don't have anything else?
+  Speaker 1 09:05
+Next next Friday is 11th. Exactly who, on the 11th, please begin 14th morning of 14th correct? Yeah, so they want to do it on the 11th. You can do it on one of the weekends. On the oh, you want to do it early. I mean, we would need some downtime.
 
-  Speaker 3 55:21
-And you mentioned there is a. Meeting with Munich to Showcase some something on December 16th or something, right? Last time, maybe two?
+09:27
+We can do it earlier. That shouldn't be a problem, but uh,
 
-  Speaker 1 55:32
-Yeah, then I, I don't have the information there.
+  Speaker 2 09:31
+If we miss Leavens, right, getting a change in after that will be will be crazy difficult? Yep.
 
-55:37
-There is. There is the odds review, which comes in, and there are some special topics there. So, if we have the gt50 enhancement for the multi-modal education? Then, we can show that in that meeting. Okay, I mean, we can show them the proposal of how it would work. We may not have the final product yet.
+  Speaker 1 09:41
+And it's not even a zero day vulnerability or anything for me to make a case and submit a change, right?
 
-  Speaker 3 56:01
-You can draw that as a, you know, this is something that's currently in the works, and we will have it soon. Sort of a thing. It'll be like some. But, um, you know? Something newsworthy for Munish. Yeah, I have to run it by a joy, so let this come up with the proposal that we've seen.
+09:53
+But we would need down time though, so they would be okay with downtime on the weeknight. I guess. For how long?
 
-56:20
-Okay, so okay. Uh, come up with the proposal, and then I can show it to a joy. And then, with that, we can.
+  Speaker 2 10:05
+As long as I mean, the all the engines have to get updated,
 
-56:30
-We can go go with that. It doesn't have to be. This one, we could do it in the next one depending on, you know? What his take is.
+  Speaker 1 10:07
+Which is pretty quickly. I mean, they have automation scripts, right? It's not as bad. And I request you to bring in. Tomorrow morning. Into a caller. Do you want to do it this evening to see if we can quickly pull people? Here we can do that, but I think they're already set on the 11th is.
 
-  Speaker 2 56:43
-Oh, okay,
+10:31
+I mean, Tracy, we would probably need Tracy also, right? Who did you talk to per level? Yeah, this was a conversation that happened just before the migration cut over happened. So, me, Rudy, and uh, what's his name? Uh, Tracy's. Tracy's boss.
 
-  Speaker 1 56:44
-The one thing. Yeah, one thing is, we are working on it. The other thing, the question is, if you show we are working on it. We have to come up with a specific timeline and say, yeah. This will be done on this state, right? Yes, and the first thing they're going to ask if it's a proposal.
+  Speaker 2 10:52
+All right,
 
-56:57
-Yep, if you have already done it, and we can say this is ready to go. This is what we have done. That's a better. And Munich is Munich will ask. From what I've heard, Munich is like that, he will ask for timelines. So, why give a proposal when it's not cooked?
+  Speaker 1 10:53
+Yeah, Rajiv, and uh, yeah, and kalpan also came in. And then, I mean, ajoy wants one upgrade done right to two upgrades per year. So, that's what he he wants it. I'm all done. Please give me one second. Yeah, the freeze begins. Yen freeze begins. Oh yeah, Monday morning provision, which is zero zero hours.
 
-  Speaker 3 57:18
-Okay, if it is ready, we can. We can just say. However, the proposal come up with the timeline. Get all the access.
+  Speaker 2 11:14
+So, we have to figure out something between 11, 12, and 13.
 
-  Speaker 1 57:28
-And then, when it is done, we can say it will be done next week. We have been working on it. It will be ready next week, so that way I can say, even though we we are ready ourselves. Yes,
+11:21
+My problem is after 14 days, we have to roll back in the pain in the next deal. Do you foresee a reason to roll back. No, no, no, it's only rules rule updates, so there won't be any, let's go, then let's show it. Yeah.
 
-  Speaker 3 57:37
-We can
+11:37
+Yeah, I'm fine. Okay.
 
-  Speaker 1 57:37
-Say it will be ready for consumption next week, right? We still have to do some documentation stuff like that. I think that will be a better, uh? Uh, that will be a better. Uh, you know?
+  Speaker 1 11:39
+Yep, thank you. Thanks, thanks. Yeah, thank you.
 
-57:56
-Okay.
+  Speaker 2 11:43
+Thank you! Yeah,
 
-58:01
-Or anything else? Oh no, nothing else. Okay, I think, uh, we're good then.
+  Speaker 1 11:43
+Bye, and
 
-  Speaker 2 58:09
-Uh, I have to interview Dante. Okay, all right. All right, thanks again. Yeah, bye.
+  Speaker 2 11:44
+Again. Like, for deep, I had no intent of exploding. Anybody? Don't let that ride your mind. I, it's not writing my mind. It's.
+
+  Speaker 1 11:53
+No, actually noticed it. And, uh, he was, like, he added, you saw that. I don't know if you noticed, but he, in one of the responses he had at me and.
+
+12:03
+Super awkward in sending those. I know that's for sure. Yeah, yeah, okay. Okay, all right, all good. Yeah, thanks. Thanks.
